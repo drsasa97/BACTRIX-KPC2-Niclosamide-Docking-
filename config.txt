@@ -1,0 +1,13 @@
+receptor = kpc2.pdbqt
+ligand = niclosamide.pdbqt
+
+center_x = 57.9
+center_y = -23.3
+center_z = -1.6
+
+size_x = 22
+size_y = 22
+size_z = 22
+
+exhaustiveness = 16
+num_modes = 9
